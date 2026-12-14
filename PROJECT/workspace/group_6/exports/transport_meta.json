@@ -1,0 +1,16 @@
+{
+  "group": 6,
+  "concession": "b010227",
+  "contaminant": "Perchloroethylene (PCE)",
+  "threshold_mg_L": 0.04,
+  "compliance_location": "Property boundary",
+  "source_concentration_mg_L": 2.9,
+  "release_type": "pulse",
+  "duration_days": 90,
+  "simulation_days": 1095,
+  "ncpl": 4883,
+  "nstp": 2071,
+  "peak_mg_L": 0.08866965775050673,
+  "t_peak_days": 189.3897948448173,
+  "t_exceedance_days": 127.0068385060496
+}
