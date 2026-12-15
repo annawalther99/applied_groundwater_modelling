@@ -10,12 +10,9 @@ See [`COLLABORATION.md`](COLLABORATION.md) for who drafts which section, and
 **Start from the template — you do not have to build the skeleton.** The same structure
 ships in three interchangeable formats; pick one, copy it into your group folder, and
 delete the guidance blocks as you fill them in:
-
-| File | For |
-|---|---|
-| [`report_template.md`](report_template.md) | JupyterHub, VS Code, any text editor. The maintained source. |
-| [`report_template.tex`](report_template.tex) | LaTeX / Overleaf. Plain `article` class — compiles anywhere. |
-| `report_template.docx` | Microsoft Word, with real heading styles. |
+**Group 6 uses the Markdown report format.**
+The working report is available in [report.md](report.md).
+The final report will be submitted as `report.pdf`.
 
 Each section below tells you what that section is **for**. The template tells you where
 to type.

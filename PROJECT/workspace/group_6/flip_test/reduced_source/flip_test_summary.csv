@@ -1,0 +1,3 @@
+Scenario,Pumping_rate_m3_d,Source_concentration_mg_L,Peak_mg_L,Peak_time_days,First_exceedance_days,Peak_lower_20pct,Peak_upper_20pct,Verdict
+Original,4320.0,2.9,0.08866930467823139,190.44713308784725,127.0068385060496,0.07093544374258512,0.10640316561387766,Robust exceedance
+Reduced source,4320.0,0.87,0.026600777246876567,190.44713308784725,,0.021280621797501256,0.03192093269625188,Robust below threshold

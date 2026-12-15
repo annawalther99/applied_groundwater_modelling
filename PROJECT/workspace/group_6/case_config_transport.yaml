@@ -51,7 +51,7 @@
 # nothing, it stated the wrong number. Target state of milestone M3b; the
 # structural gate `submodel_buffer_blocks` expects zero and now gets it.
 # -------------------------------------------------------------------------
-title: "Impact of geothermal wells and river restoration on groundwater flow in the Limmat Valley" # TODO: Tailor with your contaminant
+title: "PCE transport and contamination risk at the extraction well" # TODO: Tailor with your contaminant
 
 description: >
 
@@ -589,6 +589,8 @@ transport_scenarios:
         threshold_mg_L: 0.0002          # Very low drinking water advisory (0.2 µg/L)
         compliance_location: "Drinking water wells"
 
+######################################################################################################
+######################################################################################################
     # ========== GROUP 6: PCE - Dry Cleaning Facility Leak ==========
     - id: 6
       concession: "b010227"
@@ -672,6 +674,8 @@ transport_scenarios:
         threshold_mg_L: 0.04            # Drinking water MCL
         compliance_location: "Property boundary"
 
+######################################################################################################
+######################################################################################################
     # ========== GROUP 7: Ammonium - Leaking Sewer Line ==========
     - id: 7
       concession: "b010213"
