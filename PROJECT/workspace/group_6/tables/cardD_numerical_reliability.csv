@@ -1,0 +1,4 @@
+Comparison,Reference residual,Target residual,Combined absolute residual,Largest net change,Largest component,Signal-to-residual ratio,Interpretation
+Doublet vs. Baseline,4.09947339019709,9.94726738218742,14.04674077238451,6.3558637705791625,RIV,0.45247960886945454,Interpret cautiously
+Restoration vs. Baseline,4.09947339019709,20.814343520491093,24.913816910688183,3359.285523835544,RIV,134.83624511964643,Strong signal relative to residual
+Restoration vs. Doublet,9.94726738218742,20.814343520491093,30.761610902678513,3365.6413876061233,RIV,109.41044011817554,Strong signal relative to residual
